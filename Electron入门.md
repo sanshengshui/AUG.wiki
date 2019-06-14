@@ -1,8 +1,4 @@
-你最近用过Slack
-
-[^1]: qiyexiezuoruanjian
-
-也许你已经在Atom中编写了一些代码或Visual Studio Code或使用WhatsApp桌面向朋友发送消息应用。如果是这样，那么你已经使用了Electron应用程序。那么，什么是电子？简短的版本是它是一个用于构建桌面应用程序的平台使用Web技术在macOS，Windows和Linux上运行。电子结合带有Chromium的Node.js-- Google Chrome的开源基础。该长篇大论是本书的重点，特别是第1章。
+你最近用过Slack也许你已经在Atom中编写了一些代码或Visual Studio Code或使用WhatsApp桌面向朋友发送消息应用。如果是这样，那么你已经使用了Electron应用程序。那么，什么是电子？简短的版本是它是一个用于构建桌面应用程序的平台使用Web技术在macOS，Windows和Linux上运行。电子结合带有Chromium的Node.js-- Google Chrome的开源基础。该长篇大论是本书的重点，特别是第1章。
 
 
 
