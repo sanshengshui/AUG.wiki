@@ -1,16 +1,35 @@
-#### [ Electron入门](https://github.com/sanshengshui/AUG/wiki/Electron%E5%85%A5%E9%97%A8)
+#### [ **Part I Electron入门**](https://github.com/sanshengshui/AUG/wiki/Electron%E5%85%A5%E9%97%A8)
 
-#### **介绍Electron**
+#### **1 介绍Electron**
 
-#### **什么是Electron?**
+#### **1.1 什么是Electron?**
 
-#### **什么是Chromium内容模块?**
+#### **1.1.1 什么是Chromium内容模块?**
 
-#### **谁正在使用Electron**
+#### **1.1.2 什么是Node.Js?**
 
-#### **我需要了解什么**
+#### **1.2 谁正在使用Electron?**
 
-#### **为什么我应该用Electron**
+#### **1.3 我需要了解什么?**
 
-#### **Electron怎么工作**
+#### **1.4 为什么我应该用Electron?**
+
+#### **1.4.1 现有的技术为基础**
+
+#### **1.4.2 访问原生操作系统APIs**
+
+#### **1.4.3 增强的权限,宽松的限制**
+
+#### **1.4.3 浏览器上下文访问节点**
+
+#### **1.5 Electron怎么工作?**
+
+#### **1.5.1 主进程**
+
+#### **1.5.2 渲染器进程**
+
+#### **1.6 Electron怎么工作?**
+
+
+#### **总结**
 
