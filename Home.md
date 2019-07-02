@@ -1,8 +1,16 @@
-![](https://james-1258744956.cos.ap-shanghai.myqcloud.com/ElectronInAction/chapter03/electron.svg)
+# Electron实战　:dizzy:
+
+[<img src="https://james-1258744956.cos.ap-shanghai.myqcloud.com/ElectronInAction/chapter03/electron.svg" align="right" width="100">](https://electronjs.org)
+
+> Electron In Action 中译文版，学习 [Electron](https://electronjs.org)
+
+You might also like [Electron in Action](https://github.com/electron-in-action).
 
 
 
-第1篇 Electron入门**
+##　目录
+
+**第1篇 Electron入门**
 
 > 　　[本章简述](https://github.com/sanshengshui/AUG/wiki/1-Electron%E5%85%A5%E9%97%A8)
 
