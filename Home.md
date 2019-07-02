@@ -8,7 +8,7 @@ You might also like [Electron in Action](https://github.com/electron-in-action).
 
 
 
-##　目录
+## 目录
 
 **第1篇 Electron入门**
 
