@@ -1,6 +1,6 @@
 １Electron入门
 
-1.1 介绍Electron
+1.1 :one:介绍Electron
 
 1.2 打造你第一个Electron应用程序
 
