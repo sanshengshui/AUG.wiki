@@ -1,12 +1,10 @@
-> 初始Electron，了解如何使用Electron封装你的前端代码，调用丰富的API,以及安装教程
-
 :sparkles:**​Electron入门**
 
 :one: [介绍Electron](https://github.com/sanshengshui/AUG/wiki/1-Electron%E5%85%A5%E9%97%A8)
 
 :two:[打造你第一个Electron应用程序](https://github.com/sanshengshui/AUG/wiki/1.2-%E6%89%93%E9%80%A0%E4%BD%A0%E7%9A%84%E7%AC%AC%E4%B8%80%E4%B8%AAElectron%E5%BA%94%E7%94%A8)
 
-> 使用 JavaScript, HTML 和 CSS 构建跨平台的桌面应用
+------
 
 :boom:**用Electron构建跨平台应用程序**
 
@@ -32,8 +30,7 @@
 
 :one::one:用Spectron测试应用程序
 
-> 部署，更新，发布
->
+------
 
 :beers: **部署Electron程序**
 
