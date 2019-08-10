@@ -25,8 +25,8 @@ You might also like [Electron in Action](https://github.com/electron-in-action).
 
 - **第1章** [构建一个Markdown应用程序](https://github.com/sanshengshui/AUG/wiki/2.1-%E6%9E%84%E5%BB%BA%E4%B8%80%E4%B8%AA%E7%AC%94%E8%AE%B0%E5%BA%94%E7%94%A8%E7%A8%8B%E5%BA%8F)
 - **第2章** [使用本机文件对话框和帮助进程间沟通]()
-- **第3章** [处理多窗口]([https://github.com/sanshengshui/AUG/wiki/2.3-%E5%A4%84%E7%90%86%E5%A4%9A%E7%AA%97%E5%8F%A3](https://github.com/sanshengshui/AUG/wiki/2.3-处理多窗口))
-- **第4章** [处理文件]([https://github.com/sanshengshui/AUG/wiki/2.4-%E5%A4%84%E7%90%86%E6%96%87%E4%BB%B6](https://github.com/sanshengshui/AUG/wiki/2.4-处理文件))
+- **第3章** [处理多窗口](https://github.com/sanshengshui/AUG/wiki/2.3-%E5%A4%84%E7%90%86%E5%A4%9A%E7%AA%97%E5%8F%A3)
+- **第4章** [处理文件](https://github.com/sanshengshui/AUG/wiki/2.4-%E5%A4%84%E7%90%86%E6%96%87%E4%BB%B6)
 - **第5章** 构建应用程序和上下文菜单
 - **第6章** 高级操作系统集成和动态菜单项
 - **第7章** 介绍tray模式

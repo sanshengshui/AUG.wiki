@@ -12,9 +12,9 @@
 
 :two:[​使用本机文件对话框和帮助进程间通讯](https://github.com/sanshengshui/AUG/wiki/2.2-%E4%BD%BF%E7%94%A8%E6%9C%AC%E6%9C%BA%E6%96%87%E4%BB%B6%E5%AF%B9%E8%AF%9D%E6%A1%86%E5%92%8C%E5%B8%AE%E5%8A%A9%E8%BF%9B%E7%A8%8B%E9%97%B4%E6%B2%9F%E9%80%9A)
 
-:three: 处理多窗口
+:three: [处理多窗口](https://github.com/sanshengshui/AUG/wiki/2.3-%E5%A4%84%E7%90%86%E5%A4%9A%E7%AA%97%E5%8F%A3)
 
-:four:处理文件
+:four:[处理文件](https://github.com/sanshengshui/AUG/wiki/2.4-%E5%A4%84%E7%90%86%E6%96%87%E4%BB%B6)
 
 :five:构建应用程序和上下文菜单
 
